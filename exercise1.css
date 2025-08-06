@@ -1,0 +1,11 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+  button {
+    border-top:  1px  solid red;
+    border-right: 1px dotted rgb(151, 100, 11);
+    border-left: 4px groove purple;
+    border-bottom: 3px double green;
+  }
